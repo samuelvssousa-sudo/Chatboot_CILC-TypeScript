@@ -1,8 +1,10 @@
 const DEFAULT_MODEL = "gpt-4o-mini";
+const DEFAULT_EMBEDDING_MODEL = "text-embedding-3-small";
 
 export interface AppConfig {
   readonly openaiApiKey: string;
   readonly model: string;
+  readonly embeddingModel: string;
 }
 
 let cachedConfig: AppConfig | undefined;
@@ -16,6 +18,7 @@ export function loadConfig(): AppConfig {
   cachedConfig ??= Object.freeze({
     openaiApiKey: requireEnv("OPENAI_API_KEY"),
     model: optionalEnv("OPENAI_MODEL") ?? DEFAULT_MODEL,
+    embeddingModel: optionalEnv("OPENAI_EMBEDDING_MODEL") ?? DEFAULT_EMBEDDING_MODEL,
   });
   return cachedConfig;
 }

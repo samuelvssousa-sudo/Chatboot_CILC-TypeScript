@@ -1,17 +1,11 @@
+import { normalize } from "./normalize.ts";
+
 export interface ValidationResult {
   readonly isValid: boolean;
   readonly errors: readonly string[];
 }
 
 export const DEFAULT_MAX_INPUT_LENGTH = 1000;
-
-/** Minúsculas e sem acentos: "Cartão de Crédito" e "cartao de credito" se equivalem. */
-function normalize(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLowerCase();
-}
 
 export function validateInput(
   input: string,

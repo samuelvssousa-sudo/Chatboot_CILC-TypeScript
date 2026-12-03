@@ -1,0 +1,9 @@
+POLÍTICA DE CANCELAMENTO E RESCISÃO
+
+Para cancelar o contrato, é necessário enviar uma notificação por escrito à outra parte, com antecedência mínima de 15 dias.
+
+Em caso de cancelamento pelo CONTRATANTE sem justa causa, os valores já pagos não serão devolvidos, e o CONTRATADO entregará o código-fonte produzido até a data da rescisão.
+
+Em caso de cancelamento pelo CONTRATADO sem justa causa, ele deverá devolver integralmente os valores recebidos referentes às etapas não entregues.
+
+A notificação pode ser enviada por e-mail com confirmação de leitura ou por carta registrada.

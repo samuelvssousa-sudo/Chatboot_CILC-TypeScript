@@ -2,7 +2,7 @@
   "name": "modulo03-ia",
   "version": "1.0.0",
   "private": true,
-  "description": "Exemplos de engenharia de prompt com a API da OpenAI: personas, autocrítica, retry e streaming.",
+  "description": "Exemplos de engenharia de prompt e RAG com a API da OpenAI: personas, autocrítica, retry, streaming e busca híbrida.",
   "license": "ISC",
   "type": "module",
   "engines": {
@@ -12,6 +12,9 @@
     "env:setup": "node -e \"const fs=require('node:fs');if(fs.existsSync('.env.local')){console.log('.env.local já existe, nada a fazer.')}else{fs.copyFileSync('.env.example','.env.local');console.log('.env.local criado. Preencha OPENAI_API_KEY.')}\"",
     "start": "node --env-file-if-exists=.env.local src/index.ts",
     "chat": "node --env-file-if-exists=.env.local src/chatbot.ts",
+    "ingest": "node --env-file-if-exists=.env.local src/ingest.ts",
+    "rag": "node --env-file-if-exists=.env.local src/rag.ts",
+    "test": "node --test \"src/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

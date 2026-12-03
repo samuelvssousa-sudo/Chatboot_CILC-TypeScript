@@ -1,0 +1,9 @@
+TERMO ADITIVO Nº 1 AO CONTRATO DE DESENVOLVIMENTO DE SOFTWARE
+
+Considerando a inclusão do módulo de relatórios e da integração com o sistema de pagamentos, solicitada pelo CONTRATANTE, as partes resolvem alterar o contrato original.
+
+Cláusula 1 - Novo prazo de entrega. O prazo de entrega do projeto passa a ser de 60 dias corridos, contados a partir da assinatura deste termo aditivo.
+
+Cláusula 2 - Valor adicional. Pelo novo escopo, o CONTRATANTE pagará um valor adicional de 20% sobre o valor original, junto com a parcela final.
+
+Cláusula 3 - Demais cláusulas. Permanecem inalteradas as demais cláusulas do contrato original que não conflitem com este termo aditivo.

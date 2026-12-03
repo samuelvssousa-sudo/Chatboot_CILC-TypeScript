@@ -1,0 +1,9 @@
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE DESENVOLVIMENTO DE SOFTWARE
+
+Cláusula 1 - Objeto. O CONTRATADO se obriga a desenvolver um sistema web de gestão de pedidos para o CONTRATANTE, conforme as especificações técnicas descritas no Anexo I.
+
+Cláusula 2 - Prazo de entrega. O prazo de entrega do projeto é de 30 dias corridos, contados a partir da assinatura deste contrato e do envio de todos os materiais necessários pelo CONTRATANTE.
+
+Cláusula 3 - Pagamento. O valor total do projeto será pago em duas parcelas: 50% na assinatura do contrato e 50% na entrega final, mediante aceite formal do CONTRATANTE.
+
+Cláusula 4 - Suporte. Após a entrega, o CONTRATADO oferecerá suporte técnico gratuito por 90 dias para a correção de defeitos.
